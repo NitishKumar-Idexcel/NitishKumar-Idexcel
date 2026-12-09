@@ -8,8 +8,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=NitishKumar-Idexcel&label=Profile%20views&color=0e75b6&style=flat" alt="NitishKumar-Idexcel" width="150" height="30"/> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=NitishKumar-Idexcel" alt="NitishKumar-Idexcel" /></a> </p>
-
 <ul>
 <li> <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/4b38a8c7-dd8d-4199-9eec-cb4ac20414d6" width="35">&nbsp; I’m currently Working in <a href="https://www.idexcel.com"><b>Idexcel Technologies Private Limited</b> </a>
 </li>
@@ -37,32 +35,3 @@
 <a href="https://getbootstrap.com/" target="_blank"> <img src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif" width="40"> </a>
 <a href="https://www.postgresql.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
 </p>
-<br>
-  <img  src="https://github-readme-stats.vercel.app/api?username=NitishKumar-Idexcel&show_icons=true&locale=en" alt="NitishKumar-Idexcel"/>
-</p>
-
-<h3 align="left">📊 Pull Request Stats: 2026 vs 2025</h3>
-
-<table>
-  <tr>
-    <th></th>
-    <th>Raised</th>
-    <th>Open</th>
-    <th>Merged</th>
-    <th>Closed (not merged)</th>
-  </tr>
-  <tr>
-    <td><b>2026</b></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+created%3A2026-01-01..2026-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20created%3A2026-01-01..2026-12-31&label=PRs&color=0e75b6" alt="PRs raised 2026"/></a></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+is%3Aopen+created%3A2026-01-01..2026-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20is%3Aopen%20created%3A2026-01-01..2026-12-31&label=open&color=2da44e" alt="Open PRs 2026"/></a></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+is%3Amerged+created%3A2026-01-01..2026-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20is%3Amerged%20created%3A2026-01-01..2026-12-31&label=merged&color=8250df" alt="Merged PRs 2026"/></a></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+is%3Aclosed+is%3Aunmerged+created%3A2026-01-01..2026-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20is%3Aclosed%20is%3Aunmerged%20created%3A2026-01-01..2026-12-31&label=closed&color=cf222e" alt="Closed PRs 2026"/></a></td>
-  </tr>
-  <tr>
-    <td><b>2025</b></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+created%3A2025-01-01..2025-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20created%3A2025-01-01..2025-12-31&label=PRs&color=0e75b6" alt="PRs raised 2025"/></a></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+is%3Aopen+created%3A2025-01-01..2025-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20is%3Aopen%20created%3A2025-01-01..2025-12-31&label=open&color=2da44e" alt="Open PRs 2025"/></a></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+is%3Amerged+created%3A2025-01-01..2025-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20is%3Amerged%20created%3A2025-01-01..2025-12-31&label=merged&color=8250df" alt="Merged PRs 2025"/></a></td>
-    <td><a href="https://github.com/search?q=author%3ANitishKumar-Idexcel+type%3Apr+is%3Aclosed+is%3Aunmerged+created%3A2025-01-01..2025-12-31&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ANitishKumar-Idexcel%20is%3Apr%20is%3Aclosed%20is%3Aunmerged%20created%3A2025-01-01..2025-12-31&label=closed&color=cf222e" alt="Closed PRs 2025"/></a></td>
-  </tr>
-</table>
